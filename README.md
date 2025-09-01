@@ -1,0 +1,3 @@
+URL Shortener
+
+This project is a simple and elegant URL Shortener built using React and TailwindCSS. It allows you to take any long link and instantly generate a short one. When someone visits the short link, they are redirected to the original site, and each visit is tracked to keep count. A dedicated stats page lets you view the original URL along with the total number of times the short link has been clicked. To make things cleaner, a custom logging system is used instead of console logs, ensuring every important event like link creation and redirects is properly recorded. Everything is handled on the frontend and stored in localStorage, making it quick, lightweight, and easy to use.
